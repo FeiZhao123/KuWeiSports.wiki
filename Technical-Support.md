@@ -2,9 +2,9 @@
 
 邮箱：wlwdhhh@126.com
 
-电话：+8618686055962
+电话：+8618156321896
 
-地址：郑州市文化路北环金晨嘉园26层2612
+地址：上海市长宁区中山西路263号 中山广场2203
 
 谢谢
 
@@ -12,8 +12,8 @@ You may leave a message if you have any questions.
 
 Email：wlwdhhh@126.com
 
-Tel：+8618686055962
+Tel：+8618156321896
 
-Address：No.2612 26 / F, Jinchen Jiayuan, north ring, Wenhua Road, Zhengzhou City
+2203 Zhongshan Square, 263 Zhongshan West Road, Changning District, Shanghai
 
 Thank you
